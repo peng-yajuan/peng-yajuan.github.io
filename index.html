@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Yajuan Peng — Ph.D. Candidate in Computer Science at Fudan University">
+<title>Yajuan Peng | Ph.D. Candidate</title>
+<style>
+  :root {
+    --primary: #1a365d;
+    --accent: #2b6cb0;
+    --light-accent: #ebf4ff;
+    --text: #2d3748;
+    --text-light: #4a5568;
+    --border: #e2e8f0;
+    --bg: #f7fafc;
+    --max-width: 880px;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans SC", sans-serif;
+    color: var(--text);
+    background: var(--bg);
+    line-height: 1.7;
+    font-size: 16px;
+  }
+
+  .container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 2rem 1.5rem 4rem;
+  }
+
+  /* ── Header ── */
+  header {
+    background: linear-gradient(135deg, var(--primary) 0%, #2a4a7f 100%);
+    color: #fff;
+    padding: 3rem 0 2.5rem;
+    text-align: center;
+  }
+
+  header h1 {
+    font-size: 2.25rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+  }
+
+  header .subtitle {
+    margin-top: 0.35rem;
+    font-size: 1.05rem;
+    opacity: 0.82;
+    font-weight: 400;
+  }
+
+  header .contact {
+    margin-top: 1.2rem;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    font-size: 0.92rem;
+    opacity: 0.9;
+  }
+
+  header .contact span {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+  }
+
+  header .contact a {
+    color: #bee3f8;
+    text-decoration: none;
+  }
+  header .contact a:hover { text-decoration: underline; }
+
+  /* ── Sections ── */
+  section {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1.75rem 2rem;
+    margin-top: 1.25rem;
+  }
+
+  .section-title {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--primary);
+    border-bottom: 2px solid var(--light-accent);
+    padding-bottom: 0.45rem;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .section-title .icon { font-size: 1.1rem; }
+
+  /* ── Education ── */
+  .edu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    padding: 0.7rem 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .edu-item:last-child { border-bottom: none; }
+
+  .edu-school { font-weight: 600; color: var(--text); }
+  .edu-dept { color: var(--text-light); font-size: 0.95rem; margin-top: 0.1rem; }
+  .edu-major { color: var(--accent); font-size: 0.88rem; font-weight: 500; }
+  .edu-time { font-size: 0.88rem; color: var(--text-light); white-space: nowrap; }
+  .edu-detail { font-size: 0.88rem; color: var(--text-light); margin-top: 0.2rem; }
+
+  /* ── Research ── */
+  .research-item {
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .research-item:last-child { border-bottom: none; }
+
+  .research-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .research-title {
+    font-weight: 700;
+    color: var(--primary);
+    font-size: 1.02rem;
+  }
+
+  .research-meta {
+    font-size: 0.85rem;
+    color: var(--text-light);
+    white-space: nowrap;
+  }
+
+  .research-venue {
+    font-size: 0.82rem;
+    color: var(--text-light);
+    margin-top: 0.15rem;
+  }
+
+  .research-desc {
+    margin-top: 0.5rem;
+    font-size: 0.92rem;
+    color: var(--text);
+    line-height: 1.65;
+  }
+
+  .publication {
+    margin-top: 0.45rem;
+    padding: 0.55rem 0.85rem;
+    background: var(--light-accent);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 4px 4px 0;
+    font-size: 0.9rem;
+  }
+
+  .publication .pub-title {
+    font-weight: 600;
+    color: var(--primary);
+  }
+
+  .publication .pub-authors {
+    color: var(--text-light);
+    margin-top: 0.15rem;
+  }
+
+  .publication .pub-venue {
+    font-weight: 700;
+    color: var(--accent);
+    margin-top: 0.1rem;
+  }
+
+  .pub-venue a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .pub-venue a:hover { text-decoration: underline; }
+
+  /* ── Awards ── */
+  .awards-list {
+    list-style: none;
+  }
+
+  .awards-list li {
+    padding: 0.4rem 0;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: baseline;
+    gap: 0.5rem;
+    border-bottom: 1px solid var(--border);
+  }
+  .awards-list li:last-child { border-bottom: none; }
+
+  .award-dot {
+    color: var(--accent);
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+
+  /* ── Footer ── */
+  footer {
+    text-align: center;
+    margin-top: 2rem;
+    color: var(--text-light);
+    font-size: 0.82rem;
+  }
+
+  /* ── Responsive ── */
+  @media (max-width: 640px) {
+    header h1 { font-size: 1.6rem; }
+    header .contact { flex-direction: column; gap: 0.35rem; align-items: center; }
+    section { padding: 1.25rem 1rem; }
+    .edu-item, .research-header { flex-direction: column; }
+  }
+
+  @media print {
+    body { background: #fff; }
+    header { background: var(--primary) !important; -webkit-print-color-adjust: exact; }
+    section { break-inside: avoid; border: none; padding: 1rem 0; }
+    .container { max-width: 100%; padding: 0; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <h1>Yajuan Peng &nbsp;彭雅娟</h1>
+    <div class="subtitle">Ph.D. Candidate in Computer Science &bull; Fudan University</div>
+    <div class="contact">
+      <span>yjpeng24@m.fudan.edu.cn</span>
+      <span>+86 178-6310-8506</span>
+      <span>Shanghai, China</span>
+    </div>
+  </div>
+</header>
+
+<div class="container">
+
+  <!-- ── About ── -->
+  <section>
+    <div class="section-title"><span class="icon"></span>About</div>
+    <p style="font-size:0.95rem;">
+      I am a first-year Ph.D. candidate at Fudan University, co-advised by Prof. Xiaoming Fu and Prof. Xiaoliang Wang (Nanjing University).
+      My research focuses on <strong>LLM inference infrastructure optimization</strong>, including KV cache compression, sparse attention,
+      and efficient long-context inference systems. Previously, I worked on cloud computing virtualization and congestion control in AI clusters.
+      My work has been published at NSDI, USENIX ATC, and NeurIPS (Spotlight).
+    </p>
+  </section>
+
+  <!-- ── Education ── -->
+  <section>
+    <div class="section-title"><span class="icon"></span>Education</div>
+
+    <div class="edu-item">
+      <div>
+        <div class="edu-school">Fudan University</div>
+        <div class="edu-dept">College of Computing and Intelligence Innovation</div>
+        <div class="edu-major">Ph.D. in Computer Science and Technology</div>
+        <div class="edu-detail">Advisors: Prof. Xiaoming Fu &amp; Prof. Xiaoliang Wang (NJU)</div>
+        <div class="edu-detail">Research: LLM System Infrastructure Optimization</div>
+      </div>
+      <div class="edu-time">2024.09 – Present</div>
+    </div>
+
+    <div class="edu-item">
+      <div>
+        <div class="edu-school">Southern University of Science and Technology (SUSTech) &amp; SIAT, CAS</div>
+        <div class="edu-dept">Shenzhen Institute of Advanced Technology, Digital Institute</div>
+        <div class="edu-major">M.Sc. in Electronic Science and Technology</div>
+        <div class="edu-detail">Advisor: Prof. Zhibin Yu</div>
+        <div class="edu-detail">Research: Computer Architecture — Cloud Computing Virtualization</div>
+      </div>
+      <div class="edu-time">2021.09 – 2024.06</div>
+    </div>
+
+    <div class="edu-item">
+      <div>
+        <div class="edu-school">Harbin Institute of Technology</div>
+        <div class="edu-dept">School of Information Science and Engineering</div>
+        <div class="edu-major">B.Eng. in Electronic Science and Technology</div>
+        <div class="edu-detail">Core coursework: Microprocessor Architecture, IC Design, FPGA Design</div>
+      </div>
+      <div class="edu-time">2016.09 – 2020.07</div>
+    </div>
+  </section>
+
+  <!-- ── Research ── -->
+  <section>
+    <div class="section-title"><span class="icon"></span>Research Experience</div>
+
+    <div class="research-item">
+      <div class="research-header">
+        <div class="research-title">SLM-Guided Sparse Attention for Long-Context Inference</div>
+        <div class="research-meta">Fudan University &bull; 2025.06 – Present</div>
+      </div>
+      <div class="research-venue">Advisors: Prof. Xiaoming Fu &amp; Prof. Xiaoliang Wang</div>
+      <div class="research-desc">
+        Designing the <strong>SmallInfer</strong> framework to address memory and computation bottlenecks in long-context LLM inference.
+        A lightweight SLM predicts future attention patterns of the target model, guiding dynamic sparsity decisions.
+        This overcomes the trade-off limitations of static heuristic methods and achieves algorithm-system co-optimization.
+      </div>
+      <div class="publication">
+        <div class="pub-title">SmallInfer: Dynamic Sparse Attention for Memory-efficient Long-context Inference</div>
+        <div class="pub-authors">Yajuan Peng, Yi Zhao, Ran Mei, et al.</div>
+        <div class="pub-venue">OSDI 2026 — Under Revision</div>
+      </div>
+    </div>
+
+    <div class="research-item">
+      <div class="research-header">
+        <div class="research-title">Small Model Assisted KV Cache Compression</div>
+        <div class="research-meta">Fudan University &amp; SJTU &bull; 2025.01 – 2025.05</div>
+      </div>
+      <div class="research-venue">Advisors: Prof. Xiaoming Fu &amp; Prof. Xiaoliang Wang</div>
+      <div class="research-desc">
+        Proposed a compression compensation mechanism that leverages attention similarity between same-family large and small models
+        to recover information lost by existing KV cache compression algorithms. The method corrects importance drift
+        while maintaining full compatibility with Flash Attention acceleration.
+      </div>
+      <div class="publication">
+        <div class="pub-title">SmallKV: Small Model Assisted Compensation of KV Cache Compression for Efficient LLM Inference</div>
+        <div class="pub-authors">Yi Zhao*, <strong>Yajuan Peng*</strong> (Equal Contribution), Nguyen Cam-Tu, et al.</div>
+        <div class="pub-venue">NeurIPS 2025 <strong>Spotlight</strong></div>
+      </div>
+    </div>
+
+    <div class="research-item">
+      <div class="research-header">
+        <div class="research-title">Programmable Congestion Control for AI Clusters</div>
+        <div class="research-meta">Fudan University &amp; ByteDance &bull; 2024.08 – 2025.04</div>
+      </div>
+      <div class="research-venue">Advisors: Prof. Xiaoming Fu &amp; Prof. Xiaoliang Wang</div>
+      <div class="research-desc">
+        Identified barriers hindering advanced algorithm deployment in AI data center networks.
+        Proposed a simple, flexible, high-performance congestion control framework that mitigates RoCEv2 congestion
+        caused by hardware limitations and AI traffic characteristics, improving cluster communication efficiency.
+      </div>
+      <div class="publication">
+        <div class="pub-title">Barre: Empowering Simplified and Versatile Programmable Congestion Control in High-Speed AI Clusters</div>
+        <div class="pub-authors">Yajuan Peng, Haoran Wei, Xiaoliang Wang, et al.</div>
+        <div class="pub-venue">USENIX ATC 2025</div>
+      </div>
+    </div>
+
+    <div class="research-item">
+      <div class="research-header">
+        <div class="research-title">QoS-Aware CPU Virtualization Scheduling in Public Clouds</div>
+        <div class="research-meta">SIAT, CAS &amp; Huawei &bull; 2021.09 – 2024.06</div>
+      </div>
+      <div class="research-venue">Advisor: Prof. Zhibin Yu</div>
+      <div class="research-desc">
+        Addressed resource contention in oversubscribed public cloud environments. Proposed a QoS-aware
+        cooperative scheduling mechanism that enables multi-workload colocation management while strictly
+        guaranteeing the performance of latency-sensitive applications, significantly improving server resource utilization.
+      </div>
+      <div class="publication">
+        <div class="pub-title">UFO: The Ultimate QoS-Aware Core Management for Virtualized and Oversubscribed Public Clouds</div>
+        <div class="pub-authors">Yajuan Peng, Shuang Chen, Yi Zhao, Zhibin Yu</div>
+        <div class="pub-venue"><a href="https://www.usenix.org/conference/nsdi24/presentation/peng-yajuan" target="_blank">USENIX NSDI 2024</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Awards ── -->
+  <section>
+    <div class="section-title"><span class="icon"></span>Honors &amp; Awards</div>
+    <ul class="awards-list">
+      <li><span class="award-dot">▸</span> Fudan University First-Class Academic Scholarship (2025–2026)</li>
+      <li><span class="award-dot">▸</span> Fudan University First-Class Academic Scholarship (2024–2025)</li>
+      <li><span class="award-dot">▸</span> CAS President's Scholarship (2023–2024)</li>
+      <li><span class="award-dot">▸</span> SUSTech Outstanding Graduate &amp; Outstanding Thesis (2024)</li>
+    </ul>
+  </section>
+
+</div>
+
+<footer>
+  <div class="container">
+    &copy; 2025 Yajuan Peng &mdash; Last updated May 2025
+  </div>
+</footer>
+
+</body>
+</html>
